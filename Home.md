@@ -1,0 +1,1 @@
+Welcome to Hyacinth! Hyacinth is a dual-use Bukkit plugin development library, and it's own module development platform.
